@@ -2,6 +2,9 @@
   "name": "veridoc",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": ">=20.11.1"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -10,6 +13,8 @@
     "generate:pdfs": "node scripts/generate-fake-pdfs.mjs"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.101.1",
+    "groq-sdk": "^1.1.2",
     "next": "16.2.1",
     "openai": "^6.33.0",
     "pdf-parse": "1.1.1",
